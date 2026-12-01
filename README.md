@@ -7,6 +7,11 @@ User activity is recorded along with masked IP address information.<br>
 You can customize it.<br>
 You can also add different language options. (Currently, Turkish and English are included in the package.)*
 
+***Requirements***
+
+- PHP `>= 8.0`
+- Laravel / Illuminate `^9.0`, `^10.0`, `^11.0`, `^12.0` or `^13.0` (Laravel 13 requires PHP `>= 8.3`)
+
 ***Installation steps***
 
 **1**. Install the package via Composer:
